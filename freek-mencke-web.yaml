@@ -29,7 +29,7 @@ spec:
       automountServiceAccountToken: false
       containers:
         - name: freek-mencke-web
-          image: freekmencke/freek-mencke-web@sha256:9cd9679518a8aa405921623baef48ae7742d7e386163d43cebf0e9b11089b48d
+          image: freekmencke/freek-mencke-web@sha256:942c8688e89478065ff8ee422a909cb83643ad99c0c30d1048475e9bb78c754b
           imagePullPolicy: IfNotPresent
           env:
             - name: HOST
