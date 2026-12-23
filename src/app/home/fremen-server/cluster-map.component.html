@@ -61,12 +61,12 @@
   <h3>The map as text</h3>
   <ul>
     <li>
-      I push to main. Flux, inside the cluster, deploys the three apps from it: freek-mencke-web, osrs-tracker-web and
-      osrs-tracker-api. MongoDB, Traefik and CrowdSec aren’t Flux’s.
+      I push to main. Flux, inside the cluster, deploys the apps from it, among them freek-mencke-web, osrs-tracker-web
+      and osrs-tracker-api. MongoDB, Traefik and CrowdSec aren’t Flux’s.
     </li>
     <li>
-      Visitors reach the cluster through Traefik, which serves the three apps. CrowdSec sits beside it and bans whoever
-      knocks too hard.
+      Visitors reach the cluster through Traefik, which serves the apps. CrowdSec sits beside it and bans whoever knocks
+      too hard.
     </li>
     <li>osrs-tracker-web talks to osrs-tracker-api, and osrs-tracker-api uses MongoDB.</li>
     <li>

@@ -48,9 +48,9 @@ export const CLUSTER_PARTS: readonly ClusterPart[] = [
   {
     key: 'flux',
     name: 'Flux',
-    note: 'Deploys the three apps',
+    note: 'Deploys the apps',
     look: 'flux',
-    workload: { ref: 1, name: 'kustomize-controller', does: 'Flux, deploying the three apps', pods: 1 },
+    workload: { ref: 1, name: 'kustomize-controller', does: 'Flux, deploying the apps', pods: 1 },
   },
   {
     key: 'web',
