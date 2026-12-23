@@ -40,7 +40,8 @@ const PAGES: readonly DeckPage[] = [
   {
     slug: 'item',
     caption: 'An item’s details',
-    altDesk: 'The Abyssal whip’s price page: stat cards above a price chart.',
+    altDesk:
+      'The Abyssal whip’s price page: stat cards, its price in the main game and on Hardcore Worlds, and a price chart.',
     altPhone: 'The Abyssal whip’s price page on a phone.',
   },
   {
@@ -58,7 +59,7 @@ const PAGES: readonly DeckPage[] = [
   {
     slug: 'players-online',
     caption: 'How many people are playing',
-    altDesk: 'The players online page: the number playing right now, per world and over time.',
+    altDesk: 'The players online page: the number playing right now, by world location and over time.',
     altPhone: 'The players online page on a phone.',
   },
   {
