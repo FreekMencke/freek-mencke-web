@@ -263,8 +263,9 @@ The flow and the rollback are in `README.md`. For a session:
 
 ## Security rules
 
-The slips coding agents make most (claude-kb WEBSEC-011). `/security-review` skips hardening, so these get reviewed only
-because they're stated here.
+The slips coding agents make most (see
+[Veracode's 2025 test of 100+ LLMs](https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/)).
+`/security-review` skips hardening, so these get reviewed only because they're stated here.
 
 - No `bypassSecurityTrust*`, and no markup written through the DOM (`nativeElement.innerHTML`), to make markup Angular
   strips render: it strips it on purpose. Put the markup in the template.
